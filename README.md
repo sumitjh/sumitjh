@@ -1,27 +1,16 @@
-## Sumit | Computer Vision Engineer
+## Sumit Jha | Computer Vision Engineer
 
-PhD in Computer Vision · 5 years at Samsung Research America  
-Specialties: Super Resolution · Segmentation · Gaze Estimation · Diffusion Models
+PhD in Computer Vision · 5 years at Samsung Research America
 
-**Currently building:**
-- AI Image Restoration Suite (PyTorch + FastAPI)
-- Text-Prompted Zero-Shot Segmentation (SAM + CLIP)
-- Real-Time Visual Attention Estimator
+**Shipped projects:**
 
-**Stack:** PyTorch · OpenCV · FastAPI · Docker · HuggingFace
+| Project | Live demo | Stack |
+|---------|-----------|-------|
+| [SAM Benchmark Sandbox](https://github.com/sumitjh/zero-shot-segmentation) | [HF Space ↗](https://huggingface.co/spaces/sumitjh/sam-benchmark) | SAM1/2/3.1 · CLIP · ZeroGPU (H200) |
+| [AI Image Restoration Suite](https://github.com/sumitjh/ai-image-restoration) | [HF Space ↗](https://huggingface.co/spaces/sumitjh/ai-image-restoration) | Real-ESRGAN · FastAPI · Docker |
 
+**Specialties:** zero-shot segmentation · super resolution · gaze estimation · diffusion models
 
-<!--
-**sumitjh/sumitjh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Stack:** PyTorch · OpenCV · FastAPI · Docker · HuggingFace Spaces
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📄 [Resume](https://github.com/sumitjh/cv-portfolio) · 🤗 [HuggingFace](https://huggingface.co/sumitjh)
